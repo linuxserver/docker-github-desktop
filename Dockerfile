@@ -11,8 +11,6 @@ LABEL maintainer="thelamer"
 
 # title
 ENV TITLE=Github-Desktop \
-    NO_GAMEPAD=true \
-    NO_FULL=true \
     SELKIES_DESKTOP=true \
     PIXELFLUX_WAYLAND=true
 
